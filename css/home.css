@@ -256,7 +256,7 @@ a:hover {
     object-fit: contain;
 }
 
-.work-featured .work-media img {
+.work-featured .work-media video {
     height: auto;
 }
 
