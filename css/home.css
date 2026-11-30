@@ -420,6 +420,41 @@ a:hover {
     margin-inline-start: 1rem;
 }
 
+.visitor-map {
+    display: grid;
+    justify-items: center;
+    gap: 0.5rem;
+    padding-block-end: 1.8rem;
+    text-align: center;
+}
+
+.visitor-map h2 {
+    font-size: 1.125rem;
+    line-height: 1.25;
+}
+
+.visitor-map-link {
+    display: block;
+    width: min(100%, 13.5rem);
+    border-radius: 0.35rem;
+}
+
+.visitor-map-link img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--line);
+    border-radius: inherit;
+}
+
+.visitor-map-link:hover img {
+    border-color: var(--accent);
+}
+
+.visitor-map p {
+    font-size: 0.75rem;
+}
+
 @media (max-width: 50rem) {
     .intro {
         grid-template-columns: minmax(0, 1fr) minmax(10rem, 34%);
